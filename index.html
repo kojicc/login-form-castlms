@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form Template</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen flex items-center justify-center md:bg-blue-500 bg-[url('/bg.jpg')] lg:blend-normal md:bg-blend-darken sm:bg-blend-overlay p-4">
+  
+  <div class="bg-white p-8 rounded-lg shadow-xl max-w-md w-full">
+    
+    <div class="text-center mb-6">
+      <img src="/logo.jpg" alt="Logo" class="mx-auto">
+    </div>
+    
+    <h2 class="text-2xl font-bold mb-6 text-center text-gray-800">Login Form</h2>
+   
+    <form class="space-y-4" action="#" method="POST">
+      <div>
+        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          required 
+          autocomplete="email"
+          placeholder="Enter your email"
+          class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition duration-200">   
+      </div>
+      
+      <div>
+        <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+        <input 
+          type="password" 
+          id="password" 
+          name="password" 
+          required 
+          minlength="8"
+          autocomplete="current-password"
+          placeholder="Enter your password"
+          class="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition duration-200">
+      </div>
+
+      <button 
+        type="submit" 
+        class="w-full bg-indigo-600 text-white py-2 px-4 rounded-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition duration-200 font-medium">
+        Sign In
+      </button>
+    </form>
+  </div>
+
+</body>
+</html>
